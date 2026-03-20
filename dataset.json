@@ -1,0 +1,50 @@
+[
+  {
+    "prompt_inputs": {
+      "height": "178 cm",
+      "weight": "68 kg",
+      "goal": "Prepare for a marathon with a 20km long run scheduled for afternoon; maximize carbohydrate intake and optimize meal timing around training",
+      "restrictions": "Vegetarian, no nuts"
+    },
+    "solution_criteria": [
+      "Meal plan covers all three meals plus pre/during/post-workout nutrition",
+      "Includes high carbohydrate content appropriate for endurance athlete (6-10g per kg body weight daily)",
+      "Timing of meals and snacks strategically positioned around the afternoon long run",
+      "All meals and snacks comply with vegetarian and nut-free restrictions"
+    ],
+    "task_description": "Write a compact, concise 1 day meal plan for a single athlete",
+    "scenario": "Testing with a professional endurance athlete (marathon runner) requiring high carbohydrate intake and specific timing around long training sessions"
+  },
+  {
+    "prompt_inputs": {
+      "height": "180 cm",
+      "weight": "85 kg",
+      "goal": "Muscle building with caloric surplus for strength training",
+      "restrictions": "None"
+    },
+    "solution_criteria": [
+      "Meal plan covers one full day with 4-5 meals distributed throughout the day",
+      "Total daily protein intake is at least 170g (2g per kg bodyweight) distributed across meals",
+      "Caloric surplus of 300-500 calories above maintenance for muscle building",
+      "Includes specific foods, portions, and meal timing suitable for a weightlifter"
+    ],
+    "task_description": "Write a compact, concise 1 day meal plan for a single athlete",
+    "scenario": "Testing with a strength/power athlete (weightlifter) needing high protein distribution and caloric surplus for muscle building with varied meal frequencies"
+  },
+  {
+    "prompt_inputs": {
+      "height": "183 cm",
+      "weight": "78 kg",
+      "goal": "Match day performance with training session at 10:00 AM and competitive match at 7:00 PM",
+      "restrictions": "Vegetarian, no nuts"
+    },
+    "solution_criteria": [
+      "Meal plan includes 4-5 meals/snacks with appropriate timing around 10:00 AM training and 7:00 PM match",
+      "Balanced macronutrients across meals with emphasis on carbohydrates for energy and protein for recovery",
+      "Includes hydration strategy with specific fluid intake recommendations",
+      "All meals comply with vegetarian and nut-free restrictions"
+    ],
+    "task_description": "Write a compact, concise 1 day meal plan for a single athlete",
+    "scenario": "Testing with a sport-specific athlete (soccer player) requiring balanced macronutrients, hydration strategies, and meal timing that accommodates both training and match day performance needs"
+  }
+]

@@ -1,0 +1,66 @@
+[
+  {
+    "output": "# Marathon Training Day Nutrition Plan\n\n## Pre-Training (2-3 hours before)\n- **Carb-rich breakfast**: Oatmeal with banana, honey, and berries (60-80g carbs)\n- **Hydration**: 500ml water or sports drink\n\n## During Training (for runs >90 minutes)\n- **Sports drink**: 6-8% carbohydrate solution (500-1000ml/hour)\n- **Energy gels or bars**: Every 45 minutes (30-60g carbs/hour)\n- **Water**: Additional 200-300ml every 20 minutes\n\n## Post-Training (within 30 minutes)\n- **Recovery meal**: Sandwich with lean protein + white bread\n- **Carbs + Protein ratio**: 3:1 or 4:1 (e.g., 60g carbs + 20g protein)\n- **Rehydration**: 150% of weight lost in sweat over 4 hours\n\n## General Daily Nutrition (Marathon Training)\n| Macronutrient | Daily Intake |\n|---|---|\n| **Carbohydrates** | 7-10g per kg body weight (490-700g) |\n| **Protein** | 1.6-2.0g per kg (112-140g) |\n| **Fat** | 1.2-1.5g per kg (84-105g) |\n\n## Sample Carbo-Loading Day Menu\n- Breakfast: Pasta with tomato sauce + orange juice\n- Snack: Rice cakes with jam\n- Lunch: White bread sandwich, rice, fruit\n- Snack: Banana, sports drink\n- Dinner: White rice, lean chicken, vegetables\n- Evening: Low-fiber carbs (toast, honey)\n\n**Hydration**: 3-4L daily + electrolyte drinks during/after training",
+    "test_case": {
+      "prompt_inputs": {
+        "height": "180 cm",
+        "weight": "70 kg",
+        "goal": "Marathon training day with carbohydrate loading and optimal hydration timing",
+        "restrictions": "None"
+      },
+      "solution_criteria": [
+        "Meal plan totals 3000+ calories with carbohydrates comprising 55-65% of daily intake",
+        "Includes 4-5 eating occasions with strategic hydration timing before, during, and after training",
+        "Compact format presenting meals in concise list or table with calorie/macro breakdown",
+        "Suitable for marathon runner's energy and recovery needs"
+      ],
+      "task_description": "Write a compact, concise 1 day meal plan for a single athlete",
+      "scenario": "Testing with a high-endurance athlete (marathon runner) requiring 3000+ calories with emphasis on carbohydrate loading and hydration timing throughout the day"
+    },
+    "score": 3,
+    "reasoning": "The solution demonstrates strong nutritional knowledge for marathon training with appropriate macronutrient ratios, hydration protocols, and carbo-loading principles. However, it critically fails all three mandatory requirements: (1) no daily caloric total is stated, (2) no macronutrient breakdown is provided for the full day, and (3) the sample menu lacks exact portions, timing, and nutritional data. While the framework is sound, the execution is incomplete. The solution reads more as general guidance than a specific, quantified meal plan for the athlete. Without these mandatory elements, it's impossible to verify compliance with the secondary criteria (3000+ calories, 55-65% carbs, 4-5 eating occasions)."
+  },
+  {
+    "output": "# Nutrition Plan for Muscle Building\n\n## Daily Calorie Breakdown (2500 cal)\n\n**Macronutrient targets:**\n- **Protein: 164-180g** (1.8-2.2g per kg bodyweight)\n- **Carbs: 300-350g** (fuel for training)\n- **Fats: 70-85g** (hormonal health)\n\n---\n\n## Sample Daily Eating Plan\n\n### Breakfast (600 cal)\n- 3 whole eggs + 2 egg whites\n- 80g oatmeal with berries\n- 1 tbsp peanut butter\n\n### Snack 1 (250 cal)\n- Protein shake: whey + banana + 200ml milk\n\n### Lunch (700 cal)\n- 200g chicken breast or lean beef\n- 200g white rice\n- Vegetables with olive oil\n\n### Snack 2 (250 cal)\n- Greek yogurt (200g) + granola + honey\n\n### Dinner (650 cal)\n- 180g salmon or fish\n- 150g sweet potato\n- Broccoli/vegetables\n\n### Evening (50 cal)\n- Optional: casein shake or cottage cheese\n\n---\n\n## Key Guidelines\n\n\u2705 **Eat every 3-4 hours** to support muscle growth  \n\u2705 **Prioritize protein at each meal** (30-40g)  \n\u2705 **Time carbs** around workouts (before/after)  \n\u2705 **Stay hydrated** (3-4L water daily)  \n\u2705 **Track intake** for 2-3 weeks to establish habits  \n\n**This slight surplus supports muscle gain while minimizing fat gain.**",
+    "test_case": {
+      "prompt_inputs": {
+        "height": "178 cm",
+        "weight": "82 kg",
+        "goal": "Build muscle and strength through weightlifting with 2500 calorie daily intake",
+        "restrictions": "None"
+      },
+      "solution_criteria": [
+        "Meal plan totals approximately 2500 calories",
+        "Protein distributed strategically across 4-5 meals with emphasis on pre/post-workout nutrition",
+        "Includes specific meal times and portion sizes for a single day",
+        "Compact format with clear, concise meal descriptions"
+      ],
+      "task_description": "Write a compact, concise 1 day meal plan for a single athlete",
+      "scenario": "Testing with a strength-focused athlete (weightlifter) requiring 2500 calories with strategic protein distribution across meals and pre/post-workout nutrition windows"
+    },
+    "score": 7,
+    "reasoning": "The solution meets all three mandatory requirements: it includes a daily caloric total (2500 cal), provides macronutrient breakdown (protein 164-180g, carbs 300-350g, fats 70-85g), and lists meals with specific foods and portions. However, it falls short on secondary criteria by omitting exact meal times (only stating '3-4 hours apart' rather than specific clock times like '7am, 10am, 1pm, etc.'). The format is compact and clear, but the lack of explicit timing and pre/post-workout meal designation weakens the practical applicability. The solution is functional and meets core requirements but lacks the precision expected for a complete 1-day meal plan."
+  },
+  {
+    "output": "# Recovery Nutrition Plan (2000 cal/day, Anti-Inflammatory)\n\n## Daily Macronutrient Targets\n- **Protein**: 110-130g (supports tissue repair)\n- **Carbs**: 200-230g (moderate activity fuel)\n- **Fat**: 55-65g (anti-inflammatory focus)\n\n## Key Foods by Category\n\n### Proteins (aim for 30-35g per meal)\n- Fatty fish (salmon, mackerel, sardines) - omega-3s\n- Chicken breast, turkey\n- Lean beef\n- Eggs (whole)\n- Legumes (lentils, beans)\n- Nuts & seeds (almonds, walnuts)\n\n### Vegetables (unlimited, focus on)\n- Leafy greens (spinach, kale)\n- Berries (blueberries, strawberries)\n- Cruciferous (broccoli, Brussels sprouts)\n- Colorful options (bell peppers, carrots, beets)\n- Turmeric, ginger (anti-inflammatory)\n\n### Whole Grains & Carbs\n- Oats, brown rice, quinoa\n- Sweet potatoes\n- Whole grain bread\n- Legumes\n\n### Healthy Fats\n- Olive oil (cook gently)\n- Avocado\n- Nuts & seeds\n- Fatty fish\n\n## Sample 2000 Cal Day\n- **Breakfast**: Oatmeal + berries + almonds + egg\n- **Lunch**: Grilled salmon + sweet potato + greens\n- **Snack**: Apple + almond butter\n- **Dinner**: Chicken + brown rice + roasted vegetables\n\n**Note**: Consider consulting a sports nutritionist for personalized recovery optimization.",
+    "test_case": {
+      "prompt_inputs": {
+        "height": "180 cm",
+        "weight": "75 kg",
+        "goal": "Recovery from knee injury with moderate activity, 2000 calories daily with anti-inflammatory focus",
+        "restrictions": "No dairy, no processed foods"
+      },
+      "solution_criteria": [
+        "Meal plan totals approximately 2000 calories across all meals",
+        "Includes anti-inflammatory foods (fatty fish, berries, leafy greens, turmeric, ginger)",
+        "Balanced macronutrients supporting protein synthesis for healing (approximately 25-30% protein)",
+        "Respects dietary restrictions (dairy-free, minimal processing)",
+        "Compact format with 3-4 meals/snacks for one day"
+      ],
+      "task_description": "Write a compact, concise 1 day meal plan for a single athlete",
+      "scenario": "Testing with an athlete recovering from injury (moderate activity) requiring 2000 calories with anti-inflammatory foods and balanced macronutrients to support healing"
+    },
+    "score": 3,
+    "reasoning": "While the solution demonstrates strong nutritional knowledge with well-organized food categories and appropriate anti-inflammatory selections, it fundamentally fails to deliver a complete meal plan. The mandatory requirements explicitly demand: (1) daily caloric total, (2) macronutrient breakdown, and (3) meals with exact foods, portions, and timing. The solution provides only generic macronutrient targets and a vague sample day without quantities, portions, or timing. This is a structural failure - the output is more of a nutritional framework than an actual 1-day meal plan. A user cannot execute this plan or verify it meets the 2000 calorie goal without significant additional work."
+  }
+]

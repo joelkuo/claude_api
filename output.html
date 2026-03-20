@@ -1,0 +1,293 @@
+
+    <!DOCTYPE html>
+    <html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Prompt Evaluation Report</title>
+        <style>
+            body {
+                font-family: Arial, sans-serif;
+                line-height: 1.6;
+                margin: 0;
+                padding: 20px;
+                color: #333;
+            }
+            .header {
+                background-color: #f0f0f0;
+                padding: 20px;
+                border-radius: 5px;
+                margin-bottom: 20px;
+            }
+            .summary-stats {
+                display: flex;
+                justify-content: space-between;
+                flex-wrap: wrap;
+                gap: 10px;
+            }
+            .stat-box {
+                background-color: #fff;
+                border-radius: 5px;
+                padding: 15px;
+                box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+                flex-basis: 30%;
+                min-width: 200px;
+            }
+            .stat-value {
+                font-size: 24px;
+                font-weight: bold;
+                margin-top: 5px;
+            }
+            table {
+                width: 100%;
+                border-collapse: collapse;
+                margin-top: 20px;
+            }
+            th {
+                background-color: #4a4a4a;
+                color: white;
+                text-align: left;
+                padding: 12px;
+            }
+            td {
+                padding: 10px;
+                border-bottom: 1px solid #ddd;
+                vertical-align: top;
+            }
+            tr:nth-child(even) {
+                background-color: #f9f9f9;
+            }
+            .output-cell {
+                white-space: pre-wrap;
+            }
+            .score {
+                font-weight: bold;
+                padding: 5px 10px;
+                border-radius: 3px;
+                display: inline-block;
+            }
+            .score-high {
+                background-color: #c8e6c9;
+                color: #2e7d32;
+            }
+            .score-medium {
+                background-color: #fff9c4;
+                color: #f57f17;
+            }
+            .score-low {
+                background-color: #ffcdd2;
+                color: #c62828;
+            }
+            .output {
+                overflow: auto;
+                white-space: pre-wrap;
+            }
+
+            .output pre {
+                background-color: #f5f5f5;
+                border: 1px solid #ddd;
+                border-radius: 4px;
+                padding: 10px;
+                margin: 0;
+                font-family: 'Consolas', 'Monaco', 'Courier New', monospace;
+                font-size: 14px;
+                line-height: 1.4;
+                color: #333;
+                box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.1);
+                overflow-x: auto;
+                white-space: pre-wrap; 
+                word-wrap: break-word; 
+            }
+
+            td {
+                width: 20%;
+            }
+            .score-col {
+                width: 80px;
+            }
+        </style>
+    </head>
+    <body>
+        <div class="header">
+            <h1>Prompt Evaluation Report</h1>
+            <div class="summary-stats">
+                <div class="stat-box">
+                    <div>Total Test Cases</div>
+                    <div class="stat-value">3</div>
+                </div>
+                <div class="stat-box">
+                    <div>Average Score</div>
+                    <div class="stat-value">4.3 / 10</div>
+                </div>
+                <div class="stat-box">
+                    <div>Pass Rate (≥7)</div>
+                    <div class="stat-value">33.3%</div>
+                </div>
+            </div>
+        </div>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Scenario</th>
+                    <th>Prompt Inputs</th>
+                    <th>Solution Criteria</th>
+                    <th>Output</th>
+                    <th>Score</th>
+                    <th>Reasoning</th>
+                </tr>
+            </thead>
+            <tbody>
+    
+            <tr>
+                <td>Testing with a high-endurance athlete (marathon runner) requiring 3000+ calories with emphasis on carbohydrate loading and hydration timing throughout the day</td>
+                <td class="prompt-inputs"><strong>height:</strong> 180 cm<br><strong>weight:</strong> 70 kg<br><strong>goal:</strong> Marathon training day with carbohydrate loading and optimal hydration timing<br><strong>restrictions:</strong> None</td>
+                <td class="criteria">• Meal plan totals 3000+ calories with carbohydrates comprising 55-65% of daily intake<br>• Includes 4-5 eating occasions with strategic hydration timing before, during, and after training<br>• Compact format presenting meals in concise list or table with calorie/macro breakdown<br>• Suitable for marathon runner's energy and recovery needs</td>
+                <td class="output"><pre># Marathon Training Day Nutrition Plan
+
+## Pre-Training (2-3 hours before)
+- **Carb-rich breakfast**: Oatmeal with banana, honey, and berries (60-80g carbs)
+- **Hydration**: 500ml water or sports drink
+
+## During Training (for runs >90 minutes)
+- **Sports drink**: 6-8% carbohydrate solution (500-1000ml/hour)
+- **Energy gels or bars**: Every 45 minutes (30-60g carbs/hour)
+- **Water**: Additional 200-300ml every 20 minutes
+
+## Post-Training (within 30 minutes)
+- **Recovery meal**: Sandwich with lean protein + white bread
+- **Carbs + Protein ratio**: 3:1 or 4:1 (e.g., 60g carbs + 20g protein)
+- **Rehydration**: 150% of weight lost in sweat over 4 hours
+
+## General Daily Nutrition (Marathon Training)
+| Macronutrient | Daily Intake |
+|---|---|
+| **Carbohydrates** | 7-10g per kg body weight (490-700g) |
+| **Protein** | 1.6-2.0g per kg (112-140g) |
+| **Fat** | 1.2-1.5g per kg (84-105g) |
+
+## Sample Carbo-Loading Day Menu
+- Breakfast: Pasta with tomato sauce + orange juice
+- Snack: Rice cakes with jam
+- Lunch: White bread sandwich, rice, fruit
+- Snack: Banana, sports drink
+- Dinner: White rice, lean chicken, vegetables
+- Evening: Low-fiber carbs (toast, honey)
+
+**Hydration**: 3-4L daily + electrolyte drinks during/after training</pre></td>
+                <td class="score-col"><span class="score score-low">3</span></td>
+                <td class="reasoning">The solution demonstrates strong nutritional knowledge for marathon training with appropriate macronutrient ratios, hydration protocols, and carbo-loading principles. However, it critically fails all three mandatory requirements: (1) no daily caloric total is stated, (2) no macronutrient breakdown is provided for the full day, and (3) the sample menu lacks exact portions, timing, and nutritional data. While the framework is sound, the execution is incomplete. The solution reads more as general guidance than a specific, quantified meal plan for the athlete. Without these mandatory elements, it's impossible to verify compliance with the secondary criteria (3000+ calories, 55-65% carbs, 4-5 eating occasions).</td>
+            </tr>
+        
+            <tr>
+                <td>Testing with a strength-focused athlete (weightlifter) requiring 2500 calories with strategic protein distribution across meals and pre/post-workout nutrition windows</td>
+                <td class="prompt-inputs"><strong>height:</strong> 178 cm<br><strong>weight:</strong> 82 kg<br><strong>goal:</strong> Build muscle and strength through weightlifting with 2500 calorie daily intake<br><strong>restrictions:</strong> None</td>
+                <td class="criteria">• Meal plan totals approximately 2500 calories<br>• Protein distributed strategically across 4-5 meals with emphasis on pre/post-workout nutrition<br>• Includes specific meal times and portion sizes for a single day<br>• Compact format with clear, concise meal descriptions</td>
+                <td class="output"><pre># Nutrition Plan for Muscle Building
+
+## Daily Calorie Breakdown (2500 cal)
+
+**Macronutrient targets:**
+- **Protein: 164-180g** (1.8-2.2g per kg bodyweight)
+- **Carbs: 300-350g** (fuel for training)
+- **Fats: 70-85g** (hormonal health)
+
+---
+
+## Sample Daily Eating Plan
+
+### Breakfast (600 cal)
+- 3 whole eggs + 2 egg whites
+- 80g oatmeal with berries
+- 1 tbsp peanut butter
+
+### Snack 1 (250 cal)
+- Protein shake: whey + banana + 200ml milk
+
+### Lunch (700 cal)
+- 200g chicken breast or lean beef
+- 200g white rice
+- Vegetables with olive oil
+
+### Snack 2 (250 cal)
+- Greek yogurt (200g) + granola + honey
+
+### Dinner (650 cal)
+- 180g salmon or fish
+- 150g sweet potato
+- Broccoli/vegetables
+
+### Evening (50 cal)
+- Optional: casein shake or cottage cheese
+
+---
+
+## Key Guidelines
+
+✅ **Eat every 3-4 hours** to support muscle growth  
+✅ **Prioritize protein at each meal** (30-40g)  
+✅ **Time carbs** around workouts (before/after)  
+✅ **Stay hydrated** (3-4L water daily)  
+✅ **Track intake** for 2-3 weeks to establish habits  
+
+**This slight surplus supports muscle gain while minimizing fat gain.**</pre></td>
+                <td class="score-col"><span class="score score-medium">7</span></td>
+                <td class="reasoning">The solution meets all three mandatory requirements: it includes a daily caloric total (2500 cal), provides macronutrient breakdown (protein 164-180g, carbs 300-350g, fats 70-85g), and lists meals with specific foods and portions. However, it falls short on secondary criteria by omitting exact meal times (only stating '3-4 hours apart' rather than specific clock times like '7am, 10am, 1pm, etc.'). The format is compact and clear, but the lack of explicit timing and pre/post-workout meal designation weakens the practical applicability. The solution is functional and meets core requirements but lacks the precision expected for a complete 1-day meal plan.</td>
+            </tr>
+        
+            <tr>
+                <td>Testing with an athlete recovering from injury (moderate activity) requiring 2000 calories with anti-inflammatory foods and balanced macronutrients to support healing</td>
+                <td class="prompt-inputs"><strong>height:</strong> 180 cm<br><strong>weight:</strong> 75 kg<br><strong>goal:</strong> Recovery from knee injury with moderate activity, 2000 calories daily with anti-inflammatory focus<br><strong>restrictions:</strong> No dairy, no processed foods</td>
+                <td class="criteria">• Meal plan totals approximately 2000 calories across all meals<br>• Includes anti-inflammatory foods (fatty fish, berries, leafy greens, turmeric, ginger)<br>• Balanced macronutrients supporting protein synthesis for healing (approximately 25-30% protein)<br>• Respects dietary restrictions (dairy-free, minimal processing)<br>• Compact format with 3-4 meals/snacks for one day</td>
+                <td class="output"><pre># Recovery Nutrition Plan (2000 cal/day, Anti-Inflammatory)
+
+## Daily Macronutrient Targets
+- **Protein**: 110-130g (supports tissue repair)
+- **Carbs**: 200-230g (moderate activity fuel)
+- **Fat**: 55-65g (anti-inflammatory focus)
+
+## Key Foods by Category
+
+### Proteins (aim for 30-35g per meal)
+- Fatty fish (salmon, mackerel, sardines) - omega-3s
+- Chicken breast, turkey
+- Lean beef
+- Eggs (whole)
+- Legumes (lentils, beans)
+- Nuts & seeds (almonds, walnuts)
+
+### Vegetables (unlimited, focus on)
+- Leafy greens (spinach, kale)
+- Berries (blueberries, strawberries)
+- Cruciferous (broccoli, Brussels sprouts)
+- Colorful options (bell peppers, carrots, beets)
+- Turmeric, ginger (anti-inflammatory)
+
+### Whole Grains & Carbs
+- Oats, brown rice, quinoa
+- Sweet potatoes
+- Whole grain bread
+- Legumes
+
+### Healthy Fats
+- Olive oil (cook gently)
+- Avocado
+- Nuts & seeds
+- Fatty fish
+
+## Sample 2000 Cal Day
+- **Breakfast**: Oatmeal + berries + almonds + egg
+- **Lunch**: Grilled salmon + sweet potato + greens
+- **Snack**: Apple + almond butter
+- **Dinner**: Chicken + brown rice + roasted vegetables
+
+**Note**: Consider consulting a sports nutritionist for personalized recovery optimization.</pre></td>
+                <td class="score-col"><span class="score score-low">3</span></td>
+                <td class="reasoning">While the solution demonstrates strong nutritional knowledge with well-organized food categories and appropriate anti-inflammatory selections, it fundamentally fails to deliver a complete meal plan. The mandatory requirements explicitly demand: (1) daily caloric total, (2) macronutrient breakdown, and (3) meals with exact foods, portions, and timing. The solution provides only generic macronutrient targets and a vague sample day without quantities, portions, or timing. This is a structural failure - the output is more of a nutritional framework than an actual 1-day meal plan. A user cannot execute this plan or verify it meets the 2000 calorie goal without significant additional work.</td>
+            </tr>
+        
+            </tbody>
+        </table>
+    </body>
+    </html>
+    
